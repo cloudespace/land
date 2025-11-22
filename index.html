@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <script>
+        const isDesktop = !/Android|iPhone|iPad|iPod|Windows Phone|webOS|BlackBerry/i.test(navigator.userAgent);
+        if (isDesktop) {
+            window.location.replace("https://dominiofantasma.net/erro/404/profundezas");
+        }
+    </script>
+    <!-- Resto do head -->
+</head>
+
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prazer Feminino</title>
+
+    <!-- PIXEL META ADS -->
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1974645786620215');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=1974645786620215&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff;
+        }
+
+        header {
+            background: red;
+            color: white;
+            text-align: center;
+            padding: 15px 12px;
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+
+        header p {
+            margin: 0;
+            color: rgb(213, 183, 30);
+            font-size: 34px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: auto;
+            padding: 15px;
+        }
+
+        .video-box {
+            width: 100%;
+            background: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 10px;
+        }
+
+        vturb-smartplayer {
+            width: 100% !important;
+            max-width: 450px;
+            height: auto !important;
+        }
+
+        #delayed-button {
+            display: none;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        #delayed-button a {
+            background: #00a000;
+            color: white;
+            padding: 16px 20px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            width: 92%;
+            max-width: 380px;
+            transition: 0.2s;
+        }
+
+        #delayed-button a:hover {
+            transform: scale(1.03);
+            background: #028b02;
+        }
+
+
+
+        /* Contador */
+        #countdown {
+            margin-top: 20px;
+            font-size: 20px;
+            text-align: center;
+            font-weight: bold;
+            color: #000000;
+        }
+
+        /* LOGOS */
+        .logos {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        .logos img {
+            width: 46%;
+            max-width: 140px;
+            height: auto;
+            margin: 5px;
+        }
+
+        /* Comentários com animação */
+        .comments {
+            margin-top: 30px;
+            overflow: hidden;
+            position: relative;
+            height: 420px;
+        }
+
+        .comments-inner {
+            animation: slide 30s linear infinite;
+        }
+
+        @keyframes slide {
+            0% {
+                transform: translateY(0);
+            }
+
+            100% {
+                transform: translateY(-50%);
+            }
+        }
+
+        .comment {
+            background: #f0f2f5;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .comment img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .name {
+            font-weight: bold;
+            color: #365899;
+        }
+
+        .text {
+            font-size: 14px;
+            color: #1c1e21;
+            line-height: 1.3;
+            margin: 4px 0;
+        }
+
+        .actions {
+            font-size: 12px;
+            color: #65676b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        ACESSO EXCLUSIVO A MAIOR ARMA DO
+        <p>PRAZER</p>
+        FEMININO
+        <!--<div id="countdown">Oferta expira em: <span id="timer">20:00</span></div>-->
+        <button style="font-weight: bolder; font-size: 20px; color: red;"> Restam apenas 9 vagas </button>
+
+    </header>
+
+    <div class="container">
+
+        <div class="video-box">
+            <vturb-smartplayer id="vid-691eaf17fa3f799e41ccb916"
+                style="display: block; margin: 0 auto; width: 100%; max-width: 420px;">
+            </vturb-smartplayer>
+
+            <script type="text/javascript">
+                var s = document.createElement("script");
+                s.src = "https://scripts.converteai.net/f1df50fb-970f-49ab-b064-9df54cbea37d/players/691eaf17fa3f799e41ccb916/v4/player.js";
+                s.async = true;
+                document.head.appendChild(s);
+            </script>
+        </div>
+
+
+
+        <script>
+            let time = 1250;
+            setInterval(() => {
+                time--;
+                let min = String(Math.floor(time / 60)).padStart(2, '0');
+                let sec = String(time % 60).padStart(2, '0');
+                document.getElementById("timer").textContent = `${min}:${sec}`;
+            }, 1000);
+        </script>
+
+
+        <!-- CTA  -->
+        <div id="delayed-button" style="display: none;">
+            <a href="https://www.kintu.org/product/6acc6713-5b32-40af-bd3a-6cac8b9259be">Aderir agora </a>
+
+
+            <script>
+                // CTA aos 12 minutos (720s)
+                setTimeout(() => {
+                    const cta = document.getElementById('delayed-button');
+                    cta.style.display = 'block';          // aparece no tempo certo
+                    cta.style.position = 'fixed';         // fica fixo
+                    cta.style.bottom = '20px';            // posição fixa
+                    cta.style.left = '50%';
+                    cta.style.transform = 'translateX(-50%)';
+                    cta.style.zIndex = '9999';
+                }, 720000); // 12 minutos
+            </script>
+
+
+
+
+
+            <!-- Prova social animada -->
+            <div class="comments">
+                <div class="comments-inner">
+
+                    <!-- Repito o bloco 2x para animação infinita -->
+                    <!-- BLOCO 1 -->
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img
+                                src="fotos/07-01-2017 – Angolano escreve livro focado em uma África mais social e política - Ariclene Samuel.jpg" />
+                            <span class="name">Laurindo Venâncio</span>
+                        </div>
+                        <p class="text">Ainda bem que vi o video até o final, fiz o método bem direitinho e tá dando
+                            certo
+                            🙏
+                        </p>
+                        <p class="actions">Like · Reply · 6 · 10m</p>
+                    </div>
+
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img src="fotos/443863PPP1-qm78941oadjeld2zkuisssnab3wtwg7jw242ut1roc.jpg" />
+                            <span class="name">Vitorino Jacob</span>
+                        </div>
+                        <p class="text">
+                            Fiz em casa e deu certo, e recomendo para todos!</p>
+                        <p class="actions">Like · Reply · 20 · 22m</p>
+                    </div>
+
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img src="fotos/519363PPP1-qm785k7mgwoeqe8obb9jdowlipewtm422he1l6bb6k.jpg" />
+                            <span class="name">João Eduardo</span>
+                        </div>
+                        <p class="text">
+
+                            Segui as regras as riscas e em poucos dias comecei a fazer direitinho</p>
+                        <p class="actions">Like · Reply · 5 · 33m </p>
+                    </div>
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img src="fotos/download (1).jpg" />
+                            <span class="name">Manuel Pedro</span>
+                        </div>
+                        <p class="text">Alguém já testou aqui e sabe me dizer se funciona mesmo?</p>
+                        <p class="actions">Like · Reply · 5 · 33m </p>
+                    </div>
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img src="fotos/519351PPP1-qm7853aj1w18xex923y94t6atrqaz28w05nay70eak.jpg" />
+                            <span class="name">Reginaldo Cacoi</span>
+                        </div>
+                        <p class="text">Funciona, to arrebentando minha esposa todo dia agora, graças a esse método,
+                            salvou
+                            minha vida e meu casamento!</p>
+                        <p class="actions">Like · Reply · 5 · 33m </p>
+                    </div>
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img src="fotos/484348PPP1-qm786pkitm90x8kllt54fegvnnr28ao8w63epclzks.jpg" />
+                            <span class="name">Armando Baltazar</span>
+                        </div>
+                        <p class="text">Vídeo completo muito bom, vou testar hoje!</p>
+                        <p class="actions">Like · Reply · 5 · 33m </p>
+                    </div>
+                    <div class="comment">
+                        <div style="display: flex; align-items: center;">
+                            <img src="fotos/1154464PPP1-qm78dxxteq5g982edfos42rk7e3qggdw7yswmzvxp8.jpg" />
+                            <span class="name">Júlia César </span>
+                        </div>
+                        <p class="text">Sim, meu marido tá fazendo e ta me levando para as núvens, ta funcionando sim
+                            por
+                            aqui!
+                        </p>
+                        <p class="actions">Like · Reply · 5 · 33m </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>
